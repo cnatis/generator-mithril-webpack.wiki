@@ -1,6 +1,6 @@
 # Table of Contents
 * [Getting Started](https://github.com/cnatis/generator-mithril-webpack/wiki)
-* [Mithril Application Structure](https://github.com/cnatis/generator-mithril-webpack/wiki/Mithril-Application-Structure)
+* [Application Structure](https://github.com/cnatis/generator-mithril-webpack/wiki/Application-Structure)
 * [Project Goal](https://github.com/cnatis/generator-mithril-webpack/wiki/Project-Goal)
 * [Developer Guide/Contributing](https://github.com/cnatis/generator-mithril-webpack/wiki/Developer-Guide)
 
