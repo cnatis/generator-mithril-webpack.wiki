@@ -1,0 +1,2 @@
+# Contributing
+Currently the Mithril WebPack generator is not accepting code contributions. This situation is only temporary until we have a better idea of the Mithril application structure, and where this project is heading.
