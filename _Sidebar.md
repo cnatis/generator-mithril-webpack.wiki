@@ -3,6 +3,7 @@
 * [Mithril Application Structure](https://github.com/cnatis/generator-mithril-webpack/wiki/Mithril-Application-Structure)
 * [Project Goal](https://github.com/cnatis/generator-mithril-webpack/wiki/Project-Goal)
 * [Contributing](https://github.com/cnatis/generator-mithril-webpack/wiki/Contributing)
+* [Developer Guide](https://github.com/cnatis/generator-mithril-webpack/wiki/Developer-Guide)
 
 ## Generators
 
