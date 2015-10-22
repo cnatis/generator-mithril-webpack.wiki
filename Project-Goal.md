@@ -7,7 +7,7 @@ Mithril is an un-opinionated JavaScript library for creating a virtual DOM in me
 The Mithril Webpack Yeoman generator is designed to help developers quickly scaffold a Mithril application as well as help them stick to a pre-defined application structure after work has begun on the project. This is accomplished by providing generators for all the structural needs in your application.
 
 ## Included Generators
-* [Base App Generator](#)
-* [Component Generator](#)
-* [Model Generator](#)
-* [Route Generator](#)
+* [Base App Generator](https://github.com/cnatis/generator-mithril-webpack/wiki/Base-App-Generator)
+* [Component Generator](https://github.com/cnatis/generator-mithril-webpack/wiki/Component-Generator)
+* [Model Generator](https://github.com/cnatis/generator-mithril-webpack/wiki/Model-Generator)
+* [Route Generator](https://github.com/cnatis/generator-mithril-webpack/wiki/Route-Generator)
