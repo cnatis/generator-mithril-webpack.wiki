@@ -39,6 +39,30 @@ Finally, initiate the generator:
 yo mithril-webpack
 ```
 
+### Mithril WebPack Generator Features
+
+This generator will provide the following features to your new application. Optional features are marked accordingly and the user will be prompted to decide if they would like to include them.
+
+#### WebPack
+
+WebPack is the included bundling package for this generator. WebPack will bundle all required files as well as pre-proccess files from SASS to CSS. WebPack is very extensible and too learn more please visit [the WebPack website](https://webpack.github.io/).
+
+#### SASS
+
+This generator comes packed with a SASS pre-processor. SASS brings many powerful features to CSS which you can read about [on the SASS website](http://sass-lang.com/)
+
+#### Bootstrap [OPTIONAL]
+
+You have the choice to include Bootstrap in your application when you first generate the folder structure. Your application will include Bootstrap SASS which will let you pick and choose the features you wish to use in your web application.
+
+#### jQuery [OPTIONAL]
+
+You also have the choice to include jQuery into your project. jQuery is required for Bootstrap and will be installed if you select to include Bootstrap into your application.
+
+#### Git [OPTIONAL]
+
+Users will be prompted if they would like the generator to initialize a Git repo for their project. If they choose yes, their project will be initialized with a Git repo and an initial commit already made.
+
 ### Mithril WebPack Generator Usage
 #### Base App Generator
 
