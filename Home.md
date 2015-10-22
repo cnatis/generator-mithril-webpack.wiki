@@ -1,7 +1,11 @@
-# generator-mithril-webpack [![Build Status](https://secure.travis-ci.org/cnatis/generator-mithril-webpack.png?branch=master)](https://travis-ci.org/cnatis/generator-mithril-webpack)
+# generator-mithril-webpack [![npm version](https://badge.fury.io/js/generator-mithril-webpack.svg)](https://badge.fury.io/js/generator-mithril-webpack)[![Build Status](https://secure.travis-ci.org/cnatis/generator-mithril-webpack.png?branch=master)](https://travis-ci.org/cnatis/generator-mithril-webpack) [![Join the chat at https://gitter.im/cnatis/generator-mithril-webpack](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cnatis/generator-mithril-webpack?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 > [Yeoman](http://yeoman.io) generator
 
+## Current Version Information V0.0.2
+This project is still in its infancy and is only suggested for playing with the technology until a stable version is released.
+
+[Mithril Webpack Generator Google Group](https://groups.google.com/forum/#!forum/yeoman-mithril-webpack-generator)
 
 ## Getting Started
 
@@ -39,16 +43,10 @@ yo mithril-webpack
 #### Base App Generator
 
 ```bash
-yo mithril-webpack [<appname>]
+yo mithril-webpack
 ```
 
 This generator will create the base application structure for use with this CLI tool.
-
-#####Arguments:
-[optional] appname
-
-The name of the application as well as the folder this application will be created in.
-This is optional and if run without the appname argument the generator will scaffold the app in the current directory.
 
 #### Component Generator
 
@@ -58,7 +56,7 @@ yo mithril-webpack:component <componentName>
 
 This generator will create a component for you using the current directory as the project.
 
-#####Arguments:
+##### Arguments:
 componentName
 
 The name of the component will determine the folder name used to hold the components files.
@@ -71,12 +69,12 @@ yo mithril-webpack:model <modelName>
 
 This generator will create a model file for you using the current directory as the project.
 
-#####Arguments:
+##### Arguments:
 modelName
 
 The name of the model will determine the file name of the model
 
-#####Options:
+##### Options:
 --baseUrl
 
 The base url used for all model requests.
@@ -89,12 +87,12 @@ yo mithril-webpack:route <newRoute>
 
 This generator will create a view and add it to the applications routes.
 
-#####Arguments:
+##### Arguments:
 newRoute
 
 The route url for this view. For example "/profile/new".
 
-#####Options:
+##### Options:
 --default
 
 Passing the default flag will set this route as the default route at url "/"
