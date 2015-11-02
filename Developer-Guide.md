@@ -10,4 +10,4 @@ To run the test suite open up a prompt/terminal and change directories to the pr
 
 ## Contributing
 
-Feel free to join the [Mithril Webpack Generator Google Group](https://groups.google.com/forum/#!forum/yeoman-mithril-webpack-generator) where you can post suggestions and get more information about contributing to this project.
+Feel free to join the [Mithril Webpack Generator Google Group](https://groups.google.com/forum/#!forum/yeoman-mithril-webpack-generator) where you can post suggestions, feature requests, and get more information about contributing to this project. All pull requests will require tests to ensure code quality.
