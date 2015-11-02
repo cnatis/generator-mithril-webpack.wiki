@@ -1,7 +1,8 @@
 # Table of Contents
 * [Getting Started](https://github.com/cnatis/generator-mithril-webpack/wiki)
-* [Application Structure](https://github.com/cnatis/generator-mithril-webpack/wiki/Application-Structure)
 * [Project Goal](https://github.com/cnatis/generator-mithril-webpack/wiki/Project-Goal)
+* [Application Structure](https://github.com/cnatis/generator-mithril-webpack/wiki/Application-Structure)
+* [What Are Components?](https://github.com/cnatis/generator-mithril-webpack/wiki/What-Are-Components%3F)
 * [Developer Guide/Contributing](https://github.com/cnatis/generator-mithril-webpack/wiki/Developer-Guide)
 
 ## Generators
