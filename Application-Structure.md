@@ -32,6 +32,16 @@ Project Root
     |           style.scss                --> Component specific styles
     |           view.js                   --> Mithril view for this component
     |           viewModel.js              --> View model for this component if needed
+    |
+    +---layouts
+    |   |   README.md
+    |   |   
+    |   \---myLayout                      --> Example layout structure
+    |           controller.js             --> Controller for this layout if needed
+    |           index.js                  --> Wrapper for our layout to make importing easier. No need to edit.
+    |           style.scss                --> Layout specific styles
+    |           view.js                   --> Mithril view for this layout
+    |           viewModel.js              --> View model for this layout if needed
     |           
     +---images                            --> Project images
     |       README.md
