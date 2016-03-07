@@ -2,7 +2,7 @@
 
 > [Yeoman](http://yeoman.io) generator
 
-## Current Version Information V0.0.8
+## Current Version Information V0.0.9
 This project is still in its infancy and is only suggested for playing with the technology until a stable version is released. Feel free to contribute your ideas, and feedback on our Google group.
 
 [Mithril WebPack Generator Google Group](https://groups.google.com/forum/#!forum/yeoman-mithril-webpack-generator)
@@ -57,6 +57,10 @@ WebPack allows us to automatically split our code into bundles for increased ini
 
 This generator includes code that will start to load your additional modules after the first module render, this means the end user only needs to wait to load the first module, additional modules are loaded while the user is browsing the first module.
 
+#### Long Term Cache Ready
+
+The production configuration included with this generator will add file hashes to the file names to allow for long term caching of static assets. The hashed filename comes with cache-busting capabilities, no longer will you need to tell your users to clear their cache!
+
 #### ES6/ES2015
 This generator utilizes the new ES6/ES2015 version of JavaScript. The code generated relies heavily on the use of these new features and as such it is important to understand some key concepts.
 
@@ -103,6 +107,19 @@ This generator will create a component for you using the current directory as th
 componentName
 
 The name of the component will determine the folder name used to hold the components files.
+
+#### Layout Generator
+
+```bash
+yo mithril-webpack:layout <layoutName>
+```
+
+This generator will create a layout for you using the current directory as the project.
+
+##### Arguments:
+layoutName
+
+The name of the layout will determine the folder name used to hold the layouts files.
 
 #### Model Generator
 
